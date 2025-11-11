@@ -1,0 +1,16 @@
+常规撤离点：https://game.gtimg.cn/images/dfm/cp/a20240729directory/img/lv3/cgcld.png
+火箭撤离点：https://game.gtimg.cn/images/dfm/cp/a20240729directory/img/lv3/hjcld.png
+丢包撤离点：https://game.gtimg.cn/images/dfm/cp/a20240729directory/img/lv3/tjcld.png
+付费撤离点：https://game.gtimg.cn/images/dfm/cp/a20240729directory/img/lv3/ffcld.png
+概率撤离点：https://game.gtimg.cn/images/dfm/cp/a20240729directory/img/lv3/sjcld.png
+拉闸撤离点：https://game.gtimg.cn/images/dfm/cp/a20240729directory/img/lv3/dtcld.png
+开关:https://game.gtimg.cn/images/dfm/cp/a20240729directory/img/lv3/dtwz.png
+首领：https://game.gtimg.cn/images/dfm/cp/a20240729directory/img/lv3/boss.png
+
+地图遮罩 https://game.gtimg.cn/images/dfm/cp/a20240729directory/map_mask.png
+
+行动 https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEB2rpoxX_OTinV2O3CiBzUwOmeYsT4NgACNCsAArySMFa3GYFOQ1RfSjYE.png
+标杆行动 https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEB2r1oxX_OZ8AfuixfiDkk4E3dSwiXZgACNysAArySMFawLmLNT5PJdTYE.png
+保险 https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEB2rtoxX_OjIkuLcOHuqlcM9Eov4_nLgACNSsAArySMFaFd8i_awAB07I2BA.png
+大保险 https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEB2rxoxX_OQ_tOo1qcepHgwlBkD5LIFwACNisAArySMFZEhH5bm-vw6DYE.png
+椭圆 https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEB1-doxW0XK_lxHvKsI1rJ5oGNHWFPlgACFCgAArySMFaRVdrWm4W_4TYE.png
